@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+passlib[bcrypt]
+python-multipart
+PyJWT
+cryptography
+pydantic-settings
+python-dateutil
